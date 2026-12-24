@@ -786,16 +786,16 @@ wheels = [
 
 [[package]]
 name = "pydantic-settings-export"
-version = "1.2.0"
+version = "1.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
     { name = "pydantic-settings" },
     { name = "typing-extensions", marker = "python_full_version < '3.15'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/64/71/34f32bc40cc0137e3068250fcd03ad01657d92d51816b3cbead16961022c/pydantic_settings_export-1.2.0.tar.gz", hash = "sha256:463c4034468712ad1a4efb3c8416f4be38d77c90430ce83aa0b74bf63cdeb458", size = 174627, upload-time = "2026-11-24T17:34:32.171Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b5/f4/e1954fcb6236a5ceb0fe7a330fc900dab59e5557af3bea85992e39b98571/pydantic_settings_export-1.3.0.tar.gz", hash = "sha256:6ac9ebb22a3e14b52a1b5a6f76bf6ae9a6569a87668e241e80d443f7cc99d7d3", size = 176303, upload-time = "2026-12-18T03:47:42.619Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4e/be/71311770b846b620b18721a6776817690a27d37ad00213660cec7e44151d/pydantic_settings_export-1.2.0-py3-none-any.whl", hash = "sha256:81e2791da85c27e78f83843752eb9a0f37aa4f79c190b2766b512c5686a33ff4", size = 50037, upload-time = "2026-11-24T17:34:31.098Z" },
+    { url = "https://files.pythonhosted.org/packages/44/b3/aa047889802e3b7fbf0fe8c3790804d4f0c94675835a4f2724339f3f9372/pydantic_settings_export-1.3.0-py3-none-any.whl", hash = "sha256:f903d177c8adaa0e7a5d4c878200efc6783d19165d4a241d717406a7a84ce1da", size = 50899, upload-time = "2026-12-18T03:47:41.601Z" },
 ]
 
 [[package]]
